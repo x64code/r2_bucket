@@ -1,0 +1,11 @@
+{
+  "name": "r2-test",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "test": "node test-r2.js"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3"
+  }
+}
